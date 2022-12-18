@@ -116,14 +116,6 @@ V1.7 | Jesús Ballestero López, Ángela Bernal Martín, Manuel Cabra Morón,�
 
 # Indicadores del proyecto
 
-<b style="font-weight:normal;" id="docs-internal-guid-4dc2b84e-7fff-7dc3-89ea-93a643e4418a"><div dir="ltr" style="margin-left:0pt;" align="left">
-
-Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
--- | -- | -- | -- | -- | -- | --
-
-
-</div></b>
-
 <b style="font-weight:normal;" id="docs-internal-guid-7449e5f6-7fff-aa9c-5f3e-14af0a2b5f1f"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
