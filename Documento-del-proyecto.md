@@ -41,7 +41,7 @@ Para comprobar el correcto funcionamiento de todos los tests implementados, conc
 
 Para que todos los test funcionen, el servidor debe estar ejecutándose.
 
-
+# Control de versiones
 <b style="font-weight:normal;" id="docs-internal-guid-2417255f-7fff-1ce6-6eb9-61109081726f"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Versión | Realizada por | Fecha | Descripción
@@ -128,20 +128,20 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
-Jesús Ballestero López | 62 | 18 | 9365 | 3 | 23 | Traducciones:Hacer la interfaz traducible Traducir la interfaz al español Traducir la interfaz a otros idiomas (alemán)
+Jesús Ballestero López | 62 | 18 | 9365 | 3 | 23 | Traducciones:Hacer la interfaz traducible. Traducir la interfaz al español. Traducir la interfaz a otros idiomas (alemán)
 
 </div></b>
 <b style="font-weight:normal;" id="docs-internal-guid-1c347baa-7fff-cac8-5fdc-f8ead7618ebe"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 <b style="font-weight:normal;" id="docs-internal-guid-54b3ca4b-7fff-e84c-df7a-b6ce0a8b5482"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Manuel Cabra Morón | 60 | 20 | 2265 | 6 | 15 | Traducciones:Hacer la interfaz traducible Traducir la interfaz al español Traducir la interfaz a otros idiomas (alemán)Autenticación:Autenticación con redes sociales: GoogleAutenticación con redes sociales: TwitterRegistro de usuarios. Formulario de registro que crea nuevos usuarios
+Manuel Cabra Morón | 60 | 20 | 2265 | 6 | 15 | Traducciones:Hacer la interfaz traducible. Traducir la interfaz al español. Traducir la interfaz a otros idiomas (alemán). Autenticación:Autenticación con redes sociales: Google. Autenticación con redes sociales: Twitter. Registro de usuarios. Formulario de registro que crea nuevos usuarios
 -- | -- | -- | -- | -- | -- | --
 
 
 </div></b>
 
-Ángela Bernal Martín | 62 | 25 | 705 | 6 | 33 | Traducciones:Hacer la interfaz traducible Traducir la interfaz al español Traducir la interfaz a otros idiomas (alemán)Visualización de resultados: Pintado de gráficas y estudio de datos
+Ángela Bernal Martín | 62 | 25 | 705 | 6 | 33 | Traducciones:Hacer la interfaz traducible. Traducir la interfaz al español. Traducir la interfaz a otros idiomas (alemán). Visualización de resultados: Pintado de gráficas y estudio de datos
 -- | -- | -- | -- | -- | -- | --
 
 
@@ -149,7 +149,7 @@ Manuel Cabra Morón | 60 | 20 | 2265 | 6 | 15 | Traducciones:Hacer la interfaz t
 
 <b style="font-weight:normal;" id="docs-internal-guid-be3acdb6-7fff-1ab8-184f-58bc8e6d04cc"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Mercedes Iglesias Martín | 62 | 25 | 1118 | 8 | 30 | Traducciones:Hacer la interfaz traducible Traducir la interfaz al español Traducir la interfaz a otros idiomas (alemán)Visualización de resultados: Pintado de gráficas y estudio de datos
+Mercedes Iglesias Martín | 62 | 25 | 1118 | 8 | 30 | Traducciones:Hacer la interfaz traducible. Traducir la interfaz al español. Traducir la interfaz a otros idiomas (alemán). Visualización de resultados: Pintado de gráficas y estudio de datos
 -- | -- | -- | -- | -- | -- | --
 
 
@@ -157,7 +157,7 @@ Mercedes Iglesias Martín | 62 | 25 | 1118 | 8 | 30 | Traducciones:Hacer la inte
 
 <b style="font-weight:normal;" id="docs-internal-guid-887be3a9-7fff-589b-02e7-f2658d4c6767"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Paola Martín Sánchez | 63 | 24 | 1432 | 5 | 23 | Traducciones:Hacer la interfaz traducible Traducir la interfaz al español Traducir la interfaz a otros idiomas (alemán)
+Paola Martín Sánchez | 63 | 24 | 1432 | 5 | 23 | Traducciones:Hacer la interfaz traducible. Traducir la interfaz al español. Traducir la interfaz a otros idiomas (alemán)
 -- | -- | -- | -- | -- | -- | --
 
 
@@ -165,7 +165,7 @@ Paola Martín Sánchez | 63 | 24 | 1432 | 5 | 23 | Traducciones:Hacer la interfa
 
 <b style="font-weight:normal;" id="docs-internal-guid-122150c6-7fff-86fd-c57b-f6ad1c35516a"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Juan Antonio Mena Vargas | 62 | 12 | 544 | 3 | 27 | Traducciones:Hacer la interfaz traducible Traducir la interfaz al español Traducir la interfaz a otros idiomas (alemán)Visualización de resultados: Pintado de gráficas y estudio de datosImplementar visualizaciones para diferentes plataformas: telegram
+Juan Antonio Mena Vargas | 62 | 12 | 544 | 3 | 27 | Traducciones:Hacer la interfaz traducible. Traducir la interfaz al español. Traducir la interfaz a otros idiomas (alemán). Visualización de resultados: Pintado de gráficas y estudio de datos. Implementar visualizaciones para diferentes plataformas: telegram
 -- | -- | -- | -- | -- | -- | --
 
 
