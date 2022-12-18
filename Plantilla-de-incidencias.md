@@ -313,6 +313,6 @@ Descripción de la incidencia: | Al hacer pruebas de vista, cuando las ejecutamo
 Prioridad: | High priority
 Etiquetas: | Bug, Code, Help Wanted
 Miembros asignados para la resolución: | Todos
-Resolución dada: | Por falta de tiempo, no hemos podido 
+Resolución dada: | Por falta de tiempo, no hemos podido solucionarlo. Hemos probado muchas opciones y no conseguimos hacer que funcionara.
 
 </div><br /></b>
