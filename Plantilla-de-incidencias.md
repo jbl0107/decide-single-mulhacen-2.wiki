@@ -301,3 +301,18 @@ Miembros asignados para la resolución: | Todos
 Resolución dada: | Por falta de tiempo, hemos comentado los 6 tests que dan fallo.
 
 </div><br /></b>
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-f308e188-7fff-c07c-3ab6-bace6d451372"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error Git Actions en rama master
+-- | --
+Generador de la incidencia: | Todos
+Descripción de la incidencia: | Al hacer pruebas de vista, cuando las ejecutamos en entorno local y con la aplicación ejecutada, los test se realizan con éxito. Cuando se activa el actions en GitHub la build da fallos en dichos tests debido a que no conseguimos runear el servidor en segundo plano para que estos test pasen correctamente.
+Prioridad: | High priority
+Etiquetas: | Bug, Code, Help Wanted
+Miembros asignados para la resolución: | Todos
+Resolución dada: | Por falta de tiempo, no hemos podido 
+
+</div><br /></b>
