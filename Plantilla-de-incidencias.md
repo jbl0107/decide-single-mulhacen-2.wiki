@@ -63,3 +63,241 @@ Miembros asignados para la resolución: | Mercedes
 Resolución dada: | Añadir las librerías numpy y matplotlib al requirements.txt
 
 </div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-c9fdc78a-7fff-27c3-ff81-4bf0f7b52b44"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error al visualizar la página visualizer
+-- | --
+Generador de la incidencia: | Ángela y Mercedes
+Descripción de la incidencia: | Al subir el incremento del Bot de Telegram a develop, no podemos visualizar la página de visualizer.html, ya que nos encontramos con un 404 Not Found.
+Prioridad: | High priority
+Etiquetas: | Bug, Code, Help Wanted
+Miembros asignados para la resolución: | Juan Antonio
+Resolución dada: | Creé un nuevo bot, junto con un nuevo token_id y un chat_id. Modificando el código fuente realizado por mis compañeros el problema era que el return de dicha función no estaba bien declarado debido a que, haciendo debug el return llegaba vacío. Cambiando el context, se solucionó este problema.
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-56a4ddc7-7fff-5d79-792d-56a3050c050c"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error al visualizar las páginas html de nuevaInfo
+-- | --
+Generador de la incidencia: | Ángela, Mercedes y Paola
+Descripción de la incidencia: | Al poner la url de algunas de las páginas html de nuevaInfo, nos encontramos con un 404 Not Found
+Prioridad: | High priority
+Etiquetas: | Bug, Code, Help Wanted
+Miembros asignados para la resolución: | Paola
+Resolución dada: | En la definición de las urls en el urls.py, habíamos definido mal las urls y sólo se mostraba la página de la última persona que había hecho commit. Se solucionó definiendo todas las urls dentro de la misma lista de urls (urlpatterns).
+
+</div></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-3ed94965-7fff-8f33-6f97-98ba60f5ffc4"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error en el incremento Bot de discord
+-- | --
+Generador de la incidencia: | Paola
+Descripción de la incidencia: | Al realizar el incremento de Bot de Discord, escribo en el chat los comandos para llamar al bot pero no funciona. No sé de qué se puede tratar.
+Prioridad: | Medium priority
+Etiquetas: | Code, Help Wanted
+Miembros asignados para la resolución: | -
+Resolución dada: | Finalmente no se ha llevado a cabo la resolución de esta incidencia por falta de tiempo y porque ya disponemos de los incrementos que necesitamos.
+
+</div></b>
+
+
+
+<b style="font-weight:normal;" id="docs-internal-guid-1319ec1b-7fff-c98e-6397-9ead88c17358"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Fallo de entendimiento con los incrementos
+-- | --
+Generador de la incidencia: | Todos los miembros del grupo
+Descripción de la incidencia: | Al principio creíamos que con sólo el incremento de traducciones con sus tres incrementos bastaba, después nos enteramos de que esto no era así y por lo tanto el proyecto se vio con retraso por el comienzo tardío a realizar los correspondientes incrementos.
+Prioridad: | High priority
+Etiquetas: | Code
+Miembros asignados para la resolución: | Todos los miembros del grupo
+Resolución dada: | Implementar más incrementos funcionales para el proyecto.
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-59a968c6-7fff-04eb-caae-81f92e42e240"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error de funcionalidad en Docker y Vagrant
+-- | --
+Generador de la incidencia: | Manuel
+Descripción de la incidencia: | fallo de la funcionalidad de los incrementos realizados en docker y vagrant debido a que no se instala bien el aspose.words
+Prioridad: | High priority
+Etiquetas: | Bug, Code, Help Wanted
+Miembros asignados para la resolución: | Manuel Cabra Morón
+Resolución dada: | Modificar la IP usada en docker. Eliminar el paquete aspose.words que no se usaba en el proyecto.
+
+</div></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-7caccf1f-7fff-43f1-9c4d-9e841bd79366"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Un miembro no ha seguido la estrategia de commits
+-- | --
+Generador de la incidencia: | Manuel
+Descripción de la incidencia: | No se ha seguido la plantilla de commits definida
+Prioridad: | High priority
+Etiquetas: | Bug, Code, Help Wanted
+Miembros asignados para la resolución: | Manuel Cabra Morón
+Resolución dada: | Seguir la plantilla de commits
+
+</div></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-2c50604a-7fff-8db6-0aa7-1654361bed9c"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Falta de pruebas unitarias para todas las integraciones
+-- | --
+Generador de la incidencia: | Todos
+Descripción de la incidencia: | No hemos realizado pruebas unitarias para todos los incrementos debido a que no a todos los incrementos que hemos realizado tiene sentido hacerles pruebas unitarias, ya que los de traducciones son pruebas de vistas, al bot de telegram e inicios de sesión de Google y Twitter no es necesario hacerle pruebas unitarias a las APIs porque ya están probadas y las gráficas correspondientes a visualizaciones de resultados de votaciones no tienen pruebas.Por lo tanto, en cuanto a pruebas unitarias solo se las hemos realizado al incremento funcional de registro e inicio de sesión implementado.
+Prioridad: | High Priority
+Etiquetas: | Code
+Miembros asignados para la resolución: | Todos
+Resolución dada: | Realizar pruebas de vista con selenium a los incrementos que no disponen de pruebas unitarias e implementar pruebas de carga con locust.
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-759c60e0-7fff-bbc7-5f06-7cc37b32b7f4"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Falta de los installs necesarios para Telegram
+-- | --
+Generador de la incidencia: | Juan Antonio
+Descripción de la incidencia: | Una vez que creé la nueva funcionalidad del bot de Telegram para visualizar los resultados, los installs necesarios para su correcto funcionamiento no los puse en los requirements.txt. Con esto cuando se subió los cambios, a los distintos compañeros no les funcionaba esta tarea.
+Prioridad: | High Priority
+Etiquetas: | Code
+Miembros asignados para la resolución: | Juan Antonio
+Resolución dada: | La resolución simplemente fue meter los installs necesarios como serían telegram y aspose.word al archivo requirements.txt
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-4c46f0ad-7fff-eb9f-5b9b-7b6ee3fc8132"><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Fallo en el enlace del bot de Telegram con la aplicación decide
+-- | --
+Generador de la incidencia: | Juan Antonio
+Descripción de la incidencia: | Cuando estaba creando la funcionalidad de visualización de resultados para Telegram, una vez tenía que coger el chat_id que se me proporcionaba, copie un id incorrecto. Por esto, cuando la tarea estaba finalizada, realice prueba informal para su funcionamiento y daba errores, es decir, no me mandaba las gráficas a Telegram.
+Prioridad: | Medium Priority
+Etiquetas: | Bug, Code
+Miembros asignados para la resolución: | Juan Antonio
+Resolución dada: | Tras bastante tiempo estancado, me di cuenta que el problema era que el chat_id no era el correcto. Siguiendo los pasos para obtener el chat_id copie el correcto y se solucionó el problema.
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-43f297a8-7fff-168a-3304-312563cd7654"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error en la ejecución en Docker del proyecto
+-- | --
+Generador de la incidencia: | Juan Antonio, Jesus y Mercedes
+Descripción de la incidencia: | Realizando el despliegue con Docker, nos daba error una vez haciendo docker-compose up en la aplicación debido a que no se reflejaban los cambios realizados. Cuando se solucionó en la rama main, y hacíamos docker-compose up nos daba un error.
+Prioridad: | High Priority
+Etiquetas: | Bug, Code
+Miembros asignados para la resolución: | Manuel
+Resolución dada: | Llegamos a la conclusión de que teníamos que borrar el contenedor anterior de Docker y realizar un nuevo docker-compose up para que se generará la imagen con la rama main funcionando correctamente.
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-7964e3ce-7fff-459f-ef3e-e157d35d2e5b"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error en tests de authentication
+-- | --
+Generador de la incidencia: | Ángela, Manuel
+Descripción de la incidencia: | Al realizar un nuevo incremento de autenticación, los tests ya implementados en authentication fallan
+Prioridad: | High Priority
+Etiquetas: | Bug, Code
+Miembros asignados para la resolución: | Ángela, Manuel
+Resolución dada: | Arreglar los tests de authentication conforme al nuevo incremento
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-4a6195c0-7fff-6bb4-50f6-69c35f79c847"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error en la barra de navegación
+-- | --
+Generador de la incidencia: | Ángela
+Descripción de la incidencia: | Al modificar la barra de navegación para incluir enlaces hacia los html traducidos realizados, daba un error 404 para uno de ellos.
+Prioridad: | High Priority
+Etiquetas: | Bug, Code
+Miembros asignados para la resolución: | Ángela
+Resolución dada: | Tomó algo de tiempo pero finalmente no fue grave, se arregló el error de código que producía este fallo, que era la corrección de un enlace hacia la página html correspondiente.
+
+</div><br /></b>
+
+
+<b style="font-weight:normal;" id="docs-internal-guid-40b22262-7fff-a523-9efb-05ebae8a99f4"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error al almacenar visualizaciones para diferentes plataformas: error de imports
+-- | --
+Generador de la incidencia: | Ángela
+Descripción de la incidencia: | Al empezar con el incremento del bot de telegram, eran necesarios unos imports determinados pero daban error en el propio código.
+Prioridad: | High Priority
+Etiquetas: | Bug, Code
+Miembros asignados para la resolución: | Ángela
+Resolución dada: | Este problema se solucionó instalando los diferentes imports con pip install y además añadiéndolos al archivo requirements.txt del proyecto.
+
+</div><br /><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-c6061c62-7fff-cf25-2a43-1c6230bb42b3"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error en el archivo django.po
+-- | --
+Generador de la incidencia: | Juan Antonio
+Descripción de la incidencia: | Cuando estábamos realizando el incremento de traducciones, como cada uno estaba realizando traducciones y modificando el archivo django.po algunos elementos estaban duplicados y daba conflicto.
+Prioridad: | High Priority
+Etiquetas: | Bug, Code
+Miembros asignados para la resolución: | Juan Antonio
+Resolución dada: | Eliminando en este archivo las traducciones duplicadas que generaban conflicto, se solucionó este problema.
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-ffc0a548-7fff-04e8-8cac-8181fcfdc896"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Añadir al requirements.tx python-bot-telegram
+-- | --
+Generador de la incidencia: | Jesús
+Descripción de la incidencia: | Cuando se estaban realizando tests de vista, a un miembro,  en la página de visualizer, le daba un error sobre que telegram no tenía el atributo ‘Bot’. Tras instalar los requisitos y ver que no se solucionaba, se realizó una búsqueda de información y se llegó a la conclusión de que no se había incluido en el requirements un paquete necesario (algunos miembros lo tenían instalado, pero no lo incluyeron en el requirements.txt)
+Prioridad: | High Priority
+Etiquetas: | Bug, Code, High Priority
+Miembros asignados para la resolución: | Jesús
+Resolución dada: | Añadiendo “python-bot-telegram” al requirements.txt se solucionó el problema.
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-e88bbc28-7fff-4835-0134-3d24906f24d7"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error configuración idioma
+-- | --
+Generador de la incidencia: | Jesús
+Descripción de la incidencia: | Tras realizar la configuración para poder traducir la interfaz, se introdujo de forma incorrecta el código de uno de los lenguajes.Por ello, al intentar traducir a ese idioma, simplemente la interfaz no se traducía a este.
+Prioridad: | High Priority
+Etiquetas: | Bug, Code, High Priority
+Miembros asignados para la resolución: | Jesús
+Resolución dada: | Tras buscar información, se consiguió averiguar que en el settings.py el código de un lenguaje estaba mal escrito.
+
+</div><br /></b>
+
+
+<b style="font-weight:normal;" id="docs-internal-guid-090d120b-7fff-91d9-528a-d5bc9d1b57a5"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error en test de traducciones de infoJornadas
+-- | --
+Generador de la incidencia: | Paola
+Descripción de la incidencia: | Al realizar el test de traducir la página infoJornadas a otro idioma, me da un error porque me dice por consola que estoy buscando name=language usando CSS.selector, esto no es verdad, porque estoy buscando BY.NAME.
+Prioridad: | High Priority
+Etiquetas: | Bug, Code, High Priority, Help wanted
+Miembros asignados para la resolución: | Paola, Ángela y Jesús
+Resolución dada: | Lo he subido a mi rama y dos compañeros han comprobado mi código, a ellos no les da error, por lo que la incidencia ha sido resuelta.
+
+</div><br /></b>
+
+<b style="font-weight:normal;" id="docs-internal-guid-f308e188-7fff-c07c-3ab6-bace6d451372"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Título: | Error en algunos tests de store y uno de mixnet (tests ya implementados, no por nosotros)
+-- | --
+Generador de la incidencia: | Todos
+Descripción de la incidencia: | Dan fallo algunos tests de store y uno de mixnet.  Se han intentado arreglar, pero dado que el fallo surgió justo antes de la entrega, no nos ha dado tiempo a solucionarlo.
+Prioridad: | High priority
+Etiquetas: | Bug, Code, Help Wanted
+Miembros asignados para la resolución: | Todos
+Resolución dada: | Por falta de tiempo, hemos comentado los 6 tests que dan fallo.
+
+</div><br /></b>
